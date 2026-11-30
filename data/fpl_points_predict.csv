@@ -38,37 +38,37 @@ player_id,player_name,predicted_points,opponent_team_name,opp_difficulty_rating
 37,Lindelöf,2.0,Ipswich Town,2
 38,A.García,0.0,Ipswich Town,2
 39,Nedeljkovic,0.0,Ipswich Town,2
-40,Rogers,3.0,Nott'm Forest,2
+40,Rogers,4.0,Nott'm Forest,2
 41,Buendía,2.0,Ipswich Town,2
 42,Guessand,1.0,Hull City,2
 43,Tielemans,2.0,Brentford,3
 44,Bailey,0.0,Ipswich Town,2
 45,McGinn,3.0,Ipswich Town,2
-46,Barkley,1.0,Ipswich Town,2
+46,Barkley,2.0,Ipswich Town,2
 47,Kamara,2.0,Ipswich Town,2
 48,Onana,0.0,Ipswich Town,2
 49,Iling Jr,0.0,Ipswich Town,2
 50,Burrowes,0.0,Ipswich Town,2
 51,George Hemmings,1.0,Ipswich Town,2
-52,Alysson,2.0,Ipswich Town,2
-53,Manzambi,2.0,Ipswich Town,2
+52,Alysson,3.0,Ipswich Town,2
+53,Manzambi,3.0,Ipswich Town,2
 54,Gomes,1.0,Ipswich Town,2
 55,Watkins,0.0,Ipswich Town,2
 56,Abraham,0.0,Ipswich Town,2
-57,Petrović,3.0,Fulham,3
+57,Petrović,4.0,Fulham,3
 58,Forster,0.0,Fulham,3
 59,Dennis,0.0,Fulham,3
-60,Hill,3.0,Fulham,3
-61,Truffert,3.0,Fulham,3
+60,Hill,4.0,Fulham,3
+61,Truffert,4.0,Fulham,3
 62,Diakité,1.0,Fulham,3
 63,Milosavljević,0.0,Fulham,3
 64,Smith,3.0,Fulham,3
 65,J.Araujo,0.0,Fulham,3
 66,Soler,0.0,Fulham,3
-67,Rayan,2.0,Fulham,3
-68,Tavernier,3.0,Fulham,3
-69,Scott,1.0,Fulham,3
-70,Kluivert,2.0,Fulham,3
+67,Rayan,3.0,Fulham,3
+68,Tavernier,4.0,Fulham,3
+69,Scott,2.0,Fulham,3
+70,Kluivert,3.0,Fulham,3
 71,Cook,1.0,Fulham,3
 72,Gannon-Doak,1.0,Fulham,3
 73,Adams,3.0,Fulham,3
@@ -76,8 +76,8 @@ player_id,player_name,predicted_points,opponent_team_name,opp_difficulty_rating
 75,Christie,2.0,Fulham,3
 76,Tóth.A,0.0,Fulham,3
 77,Adli,1.0,Fulham,3
-78,Kroupi.Jr,1.0,Fulham,3
-79,Evanilson,4.0,Fulham,3
+78,Kroupi.Jr,2.0,Fulham,3
+79,Evanilson,5.0,Fulham,3
 80,Enes Ünal,0.0,Fulham,3
 81,Rodríguez,1.0,Fulham,3
 82,Kelleher,3.0,Man Utd,3
@@ -86,7 +86,7 @@ player_id,player_name,predicted_points,opponent_team_name,opp_difficulty_rating
 85,Van den Berg,3.0,Man Utd,3
 86,Lewis-Potter,3.0,Man Utd,3
 87,Ajer,3.0,Man Utd,3
-88,Kayode,3.0,Man Utd,3
+88,Kayode,4.0,Man Utd,3
 89,Henry,0.0,Man Utd,3
 90,Hickey,1.0,Man Utd,3
 91,Pinnock,2.0,Leeds,3
@@ -110,7 +110,7 @@ player_id,player_name,predicted_points,opponent_team_name,opp_difficulty_rating
 109,Verbruggen,3.0,Newcastle,3
 110,Rushworth,2.0,Leeds,3
 111,Steele,0.0,Newcastle,3
-112,Van Hecke,5.0,Sunderland,3
+112,Van Hecke,6.0,Sunderland,3
 113,F.Kadıoğlu,1.0,Newcastle,3
 114,Boscagli,4.0,Newcastle,3
 115,De Cuyper,4.0,Newcastle,3
@@ -127,7 +127,7 @@ player_id,player_name,predicted_points,opponent_team_name,opp_difficulty_rating
 126,O'Riley,0.0,Newcastle,3
 127,Gomez,4.0,Newcastle,3
 128,Buonanotte,0.0,Newcastle,3
-129,Ayari,3.0,Newcastle,3
+129,Ayari,4.0,Newcastle,3
 130,Wieffer,2.0,Newcastle,3
 131,Baleba,1.0,Brentford,3
 132,Howell,0.0,Newcastle,3
@@ -143,28 +143,28 @@ player_id,player_name,predicted_points,opponent_team_name,opp_difficulty_rating
 142,James,0.0,Nott'm Forest,2
 143,Chalobah,0.0,Nott'm Forest,2
 144,Gusto,2.0,Nott'm Forest,2
-145,Fofana,2.0,Nott'm Forest,2
+145,Fofana,3.0,Nott'm Forest,2
 146,B.Badiashile,0.0,Nott'm Forest,2
 147,Tosin,1.0,Sunderland,3
 148,Hato,1.0,Nott'm Forest,2
-149,Colwill,2.0,Nott'm Forest,2
+149,Colwill,3.0,Nott'm Forest,2
 150,M.Sarr,0.0,Nott'm Forest,2
-151,Acheampong,3.0,Nott'm Forest,2
+151,Acheampong,2.0,Nott'm Forest,2
 152,Palestra,2.0,Nott'm Forest,2
-153,Disasi,2.0,Hull City,2
-154,Palmer,3.0,Nott'm Forest,2
+153,Disasi,3.0,Hull City,2
+154,Palmer,4.0,Nott'm Forest,2
 155,Enzo,2.0,Arsenal,5
 156,Neto,3.0,Nott'm Forest,2
 157,Estêvão,3.0,Nott'm Forest,2
 158,Gittens,0.0,Nott'm Forest,2
-159,Caicedo,2.0,Nott'm Forest,2
+159,Caicedo,3.0,Nott'm Forest,2
 160,Garnacho,1.0,Ipswich Town,2
-161,Lavia,2.0,Nott'm Forest,2
+161,Lavia,3.0,Nott'm Forest,2
 162,Andrey Santos,1.0,Brentford,3
 163,D.Essugo,0.0,Nott'm Forest,2
 164,Quenda,1.0,Nott'm Forest,2
 165,João Pedro,1.0,Nott'm Forest,2
-166,N.Jackson,3.0,Ipswich Town,2
+166,N.Jackson,4.0,Ipswich Town,2
 167,Delap,3.0,Chelsea,4
 168,Marc Guiu,0.0,Nott'm Forest,2
 169,Mheuka,0.0,Nott'm Forest,2
@@ -173,7 +173,7 @@ player_id,player_name,predicted_points,opponent_team_name,opp_difficulty_rating
 172,Wilson,0.0,Leeds,3
 173,Thomas,1.0,Leeds,3
 174,Kitching,0.0,Leeds,3
-175,van Ewijk,2.0,Leeds,3
+175,van Ewijk,3.0,Leeds,3
 176,Dasilva,2.0,Leeds,3
 177,Kesler-Hayden,0.0,Leeds,3
 178,Bidwell,0.0,Leeds,3
@@ -181,9 +181,9 @@ player_id,player_name,predicted_points,opponent_team_name,opp_difficulty_rating
 180,Woolfenden,0.0,Leeds,3
 181,Brau,0.0,Leeds,3
 182,Amenda,0.0,Leeds,3
-183,Rudoni,3.0,Leeds,3
+183,Rudoni,2.0,Leeds,3
 184,Grimes,1.0,Leeds,3
-185,Sakamoto,3.0,Leeds,3
+185,Sakamoto,2.0,Leeds,3
 186,Mason-Clark,1.0,Leeds,3
 187,Eccles,0.0,Leeds,3
 188,Torp,2.0,Leeds,3
@@ -196,13 +196,13 @@ player_id,player_name,predicted_points,opponent_team_name,opp_difficulty_rating
 195,Simms,0.0,Leeds,3
 196,Markelo,0.0,Leeds,3
 197,Bassette,0.0,Leeds,3
-198,Henderson,2.0,Hull City,2
+198,Henderson,3.0,Hull City,2
 199,Benitez,1.0,Hull City,2
 200,Lacroix,1.0,Nott'm Forest,2
 201,Muñoz,2.0,Chelsea,4
-202,Richards,2.0,Hull City,2
-203,Canvot,1.0,Hull City,2
-204,Mitchell,3.0,Hull City,2
+202,Richards,3.0,Hull City,2
+203,Canvot,2.0,Hull City,2
+204,Mitchell,4.0,Hull City,2
 205,Sosa,0.0,Hull City,2
 206,Chadi Riad,0.0,Hull City,2
 207,Mingueza,2.0,Hull City,2
@@ -235,15 +235,15 @@ player_id,player_name,predicted_points,opponent_team_name,opp_difficulty_rating
 234,Patterson,0.0,Liverpool,4
 235,Aznou,0.0,Liverpool,4
 236,Dewsbury-Hall,2.0,Liverpool,4
-237,Ndiaye,3.0,Arsenal,5
+237,Ndiaye,4.0,Arsenal,5
 238,Grealish,1.0,Liverpool,4
 239,Garner,2.0,Liverpool,4
 240,Iroegbunam,3.0,Crystal Palace,2
 241,McNeil,2.0,Hull City,2
 242,George,2.0,Liverpool,4
 243,Alcaraz,1.0,Liverpool,4
-244,Armstrong,3.0,Liverpool,4
-245,Dibling,2.0,Liverpool,4
+244,Armstrong,2.0,Liverpool,4
+245,Dibling,1.0,Liverpool,4
 246,Röhl,2.0,Liverpool,4
 247,Hackney,2.0,Liverpool,4
 248,Beto,0.0,Liverpool,4
@@ -254,19 +254,19 @@ player_id,player_name,predicted_points,opponent_team_name,opp_difficulty_rating
 253,Andersen,0.0,Bournemouth,3
 254,Robinson,2.0,Bournemouth,3
 255,J.Cuenca,0.0,Bournemouth,3
-256,Tete,2.0,Bournemouth,3
+256,Tete,1.0,Bournemouth,3
 257,Bassey,2.0,Bournemouth,3
 258,Castagne,2.0,Bournemouth,3
 259,Diop,2.0,Aston Villa,3
-260,Wilson,1.0,Coventry City,2
+260,Wilson,2.0,Coventry City,2
 261,Iwobi,3.0,Bournemouth,3
 262,Smith Rowe,0.0,Bournemouth,3
 263,Kevin,0.0,Bournemouth,3
-264,Bobb,2.0,Bournemouth,3
+264,Bobb,3.0,Bournemouth,3
 265,Berge,2.0,Bournemouth,3
 266,Cairney,1.0,Bournemouth,3
 267,Lukić,1.0,Aston Villa,3
-268,King,2.0,Bournemouth,3
+268,King,3.0,Bournemouth,3
 269,Sessegnon,1.0,Bournemouth,3
 270,Reed,0.0,Bournemouth,3
 271,Muniz,2.0,Bournemouth,3
@@ -277,14 +277,14 @@ player_id,player_name,predicted_points,opponent_team_name,opp_difficulty_rating
 276,Lo-Tutala,0.0,Crystal Palace,2
 277,Egan,2.0,Crystal Palace,2
 278,Hughes,0.0,Crystal Palace,2
-279,Ajayi,2.0,Crystal Palace,2
+279,Ajayi,3.0,Crystal Palace,2
 280,Coyle,3.0,Crystal Palace,2
 281,Drameh,0.0,Crystal Palace,2
 282,Giles,2.0,Crystal Palace,2
 283,Jacob,0.0,Crystal Palace,2
 284,McCarthy,0.0,Crystal Palace,2
 285,McNair,0.0,Crystal Palace,2
-286,Belloumi,5.0,Crystal Palace,2
+286,Belloumi,4.0,Crystal Palace,2
 287,Millar,0.0,Crystal Palace,2
 288,Dowell,0.0,Crystal Palace,2
 289,Crooks,2.0,Crystal Palace,2
@@ -314,9 +314,9 @@ player_id,player_name,predicted_points,opponent_team_name,opp_difficulty_rating
 313,Clarke,1.0,Aston Villa,3
 314,Ogbene,0.0,Aston Villa,3
 315,Fatawu,2.0,Aston Villa,3
-316,Emersonn,2.0,Aston Villa,3
+316,Emersonn,1.0,Aston Villa,3
 317,Hirst,0.0,Aston Villa,3
-318,Philogene,2.0,Aston Villa,3
+318,Philogene,1.0,Aston Villa,3
 319,Szmodics,0.0,Aston Villa,3
 320,Akpom,1.0,Aston Villa,3
 321,Walle Egeli,0.0,Aston Villa,3
@@ -325,18 +325,18 @@ player_id,player_name,predicted_points,opponent_team_name,opp_difficulty_rating
 324,Mehmeti,0.0,Aston Villa,3
 325,Darlow,0.0,Brentford,3
 326,Perri,0.0,Coventry City,2
-327,Bijol,1.0,Coventry City,2
+327,Bijol,0.0,Coventry City,2
 328,Struijk,0.0,Newcastle,3
 329,Rodon,1.0,Coventry City,2
-330,Bogle,3.0,Coventry City,2
-331,Gudmundsson,3.0,Coventry City,2
-332,Justin,4.0,Coventry City,2
+330,Bogle,4.0,Coventry City,2
+331,Gudmundsson,2.0,Coventry City,2
+332,Justin,5.0,Coventry City,2
 333,Bornauw,0.0,Coventry City,2
-334,Muharemović,4.0,Coventry City,2
-335,Stach,1.0,Coventry City,2
+334,Muharemović,5.0,Coventry City,2
+335,Stach,2.0,Coventry City,2
 336,Okafor,2.0,Coventry City,2
 337,Aaronson,1.0,Coventry City,2
-338,Ampadu,3.0,Coventry City,2
+338,Ampadu,4.0,Coventry City,2
 339,Longstaff,2.0,Coventry City,2
 340,Gelhardt,1.0,Crystal Palace,2
 341,Gnonto,0.0,Coventry City,2
@@ -348,26 +348,26 @@ player_id,player_name,predicted_points,opponent_team_name,opp_difficulty_rating
 347,Nmecha,2.0,Coventry City,2
 348,Piroe,0.0,Coventry City,2
 349,Mateo Joseph,0.0,Coventry City,2
-350,A.Becker,4.0,Everton,3
+350,A.Becker,5.0,Everton,3
 351,Mamardashvili,0.0,Everton,3
 352,Woodman,0.0,Everton,3
 353,Pecsi,0.0,Everton,3
 354,Jaros,0.0,Everton,3
 355,Davies,0.0,Everton,3
-356,Virgil,4.0,Everton,3
+356,Virgil,5.0,Everton,3
 357,Frimpong,1.0,Everton,3
 358,Kerkez,4.0,Everton,3
 359,Gomez,1.0,Everton,3
 360,Bradley,0.0,Everton,3
 361,Lucky,0.0,Everton,3
-362,Jacquet,4.0,Everton,3
+362,Jacquet,5.0,Everton,3
 363,Leoni,0.0,Everton,3
 364,Tsimikas,1.0,Everton,3
 365,Ramsay,0.0,Everton,3
 366,Wirtz,4.0,Everton,3
 367,Gakpo,2.0,Everton,3
 368,Szoboszlai,3.0,Everton,3
-369,Ngumoha,3.0,Everton,3
+369,Ngumoha,2.0,Everton,3
 370,Chiesa,0.0,Everton,3
 371,Gravenberch,1.0,Everton,3
 372,Mac Allister,5.0,Everton,3
@@ -377,25 +377,25 @@ player_id,player_name,predicted_points,opponent_team_name,opp_difficulty_rating
 376,Bajcetic,0.0,Everton,3
 377,Munoz,2.0,Everton,3
 378,McConnell,0.0,Everton,3
-379,Isak,5.0,Everton,3
+379,Isak,6.0,Everton,3
 380,Ekitiké,0.0,Everton,3
 381,Koumas,1.0,Everton,3
 382,Danns,0.0,Everton,3
 383,Elliott,0.0,Everton,3
 384,Donnarumma,3.0,Arsenal,5
-385,Trafford,4.0,Coventry City,2
+385,Trafford,5.0,Coventry City,2
 386,Bettinelli,0.0,Arsenal,5
-387,O'Reilly,1.0,Arsenal,5
-388,Guéhi,1.0,Arsenal,5
-389,Matheus N.,1.0,Arsenal,5
+387,O'Reilly,2.0,Arsenal,5
+388,Guéhi,2.0,Arsenal,5
+389,Matheus N.,2.0,Arsenal,5
 390,Rúben,3.0,Arsenal,5
-391,Gvardiol,1.0,Arsenal,5
+391,Gvardiol,2.0,Arsenal,5
 392,Aït-Nouri,0.0,Arsenal,5
-393,Khusanov,3.0,Arsenal,5
+393,Khusanov,4.0,Arsenal,5
 394,Alleyne,0.0,Arsenal,5
 395,Lewis,1.0,Arsenal,5
 396,Vitor Reis,0.0,Arsenal,5
-397,Semenyo,1.0,Arsenal,5
+397,Semenyo,0.0,Arsenal,5
 398,Foden,1.0,Arsenal,5
 399,Cherki,2.0,Arsenal,5
 400,Doku,4.0,Arsenal,5
@@ -409,15 +409,15 @@ player_id,player_name,predicted_points,opponent_team_name,opp_difficulty_rating
 408,Phillips,0.0,Arsenal,5
 409,Mukasa,0.0,Arsenal,5
 410,Monga,0.0,Arsenal,5
-411,Haaland,4.0,Arsenal,5
-412,Lammens,2.0,Brentford,3
+411,Haaland,5.0,Arsenal,5
+412,Lammens,3.0,Brentford,3
 413,Bayindir,0.0,Brentford,3
 414,Heaton,0.0,Brentford,3
 415,Dorgu,1.0,Brentford,3
 416,De Ligt,1.0,Brentford,3
-417,Dalot,2.0,Brentford,3
+417,Dalot,3.0,Brentford,3
 418,Maguire,2.0,Brentford,3
-419,Martinez,1.0,Brentford,3
+419,Martinez,2.0,Brentford,3
 420,Yoro,2.0,Brentford,3
 421,Heaven,1.0,Brentford,3
 422,Mazraoui,1.0,Brentford,3
@@ -426,7 +426,7 @@ player_id,player_name,predicted_points,opponent_team_name,opp_difficulty_rating
 425,Fredricson,0.0,Brentford,3
 426,B.Fernandes,3.0,Brentford,3
 427,Mbeumo,2.0,Brentford,3
-428,Cunha,2.0,Brentford,3
+428,Cunha,3.0,Brentford,3
 429,Rashford,0.0,Brentford,3
 430,Mount,1.0,Brentford,3
 431,Amad,2.0,Brentford,3
@@ -450,7 +450,7 @@ player_id,player_name,predicted_points,opponent_team_name,opp_difficulty_rating
 449,Hall,2.0,Brighton,4
 450,Livramento,1.0,Brighton,4
 451,A.Murphy,0.0,Brighton,4
-452,Bruno G.,4.0,Man City,4
+452,Bruno G.,3.0,Man City,4
 453,Barnes,2.0,Brighton,4
 454,Elanga,1.0,Brighton,4
 455,Tonali,3.0,Sunderland,3
@@ -494,13 +494,13 @@ player_id,player_name,predicted_points,opponent_team_name,opp_difficulty_rating
 493,Kalimuendo,1.0,Chelsea,4
 494,Vicario,0.0,Sunderland,3
 495,Austin,0.0,Sunderland,3
-496,Kinsky,5.0,Sunderland,3
+496,Kinsky,6.0,Sunderland,3
 497,Dubravka,0.0,Sunderland,3
 498,Senesi,1.0,Sunderland,3
-499,Pedro Porro,3.0,Sunderland,3
+499,Pedro Porro,4.0,Sunderland,3
 500,Romero,0.0,Sunderland,3
-501,Danso,1.0,Spurs,3
-502,Robertson,2.0,Sunderland,3
+501,Danso,0.0,Spurs,3
+502,Robertson,4.0,Sunderland,3
 503,Van de Ven,3.0,Sunderland,3
 504,Vuskovic,4.0,Newcastle,3
 505,Spence,0.0,Sunderland,3
@@ -523,27 +523,27 @@ player_id,player_name,predicted_points,opponent_team_name,opp_difficulty_rating
 522,Gray,2.0,Sunderland,3
 523,Moore,0.0,Sunderland,3
 524,Olusesi,0.0,Sunderland,3
-525,Fernandes,3.0,Sunderland,3
-526,Solanke,3.0,Sunderland,3
+525,Fernandes,4.0,Sunderland,3
+526,Solanke,4.0,Sunderland,3
 527,Richarlison,0.0,Sunderland,3
 528,Scarlett,0.0,Sunderland,3
-529,Roefs,3.0,Spurs,3
+529,Roefs,4.0,Spurs,3
 530,Patterson,0.0,Spurs,3
 531,Ellborg,0.0,Spurs,3
 532,Ballard,0.0,Spurs,3
-533,Mukiele,2.0,Spurs,3
-534,Hume,2.0,Spurs,3
+533,Mukiele,3.0,Spurs,3
+534,Hume,3.0,Spurs,3
 535,Alderete,1.0,Spurs,3
 536,Reinildo,3.0,Spurs,3
 537,Seelt,0.0,Spurs,3
 538,Hjelde,0.0,Spurs,3
 539,O'Nien,4.0,Spurs,3
 540,Masuaku,0.0,Spurs,3
-541,Meunier,2.0,Spurs,3
-542,E.Le Fée,3.0,Spurs,3
+541,Meunier,3.0,Spurs,3
+542,E.Le Fée,4.0,Spurs,3
 543,Diarra,1.0,Spurs,3
-544,Xhaka,2.0,Spurs,3
-545,Sadiki,2.0,Spurs,3
+544,Xhaka,1.0,Spurs,3
+545,Sadiki,3.0,Spurs,3
 546,Adingra,0.0,Spurs,3
 547,Mundle,0.0,Spurs,3
 548,Rigg,2.0,Spurs,3
@@ -556,7 +556,7 @@ player_id,player_name,predicted_points,opponent_team_name,opp_difficulty_rating
 555,Matthews,0.0,Hull City,2
 556,Targett,0.0,Crystal Palace,2
 557,Tzolis,3.0,Man City,4
-558,Schlager,3.0,Chelsea,4
+558,Schlager,2.0,Chelsea,4
 559,Bamba,0.0,Brighton,4
 560,Penders,2.0,Nott'm Forest,2
 561,Anselmino,0.0,Nott'm Forest,2
@@ -564,7 +564,7 @@ player_id,player_name,predicted_points,opponent_team_name,opp_difficulty_rating
 563,Morita,1.0,Crystal Palace,2
 564,Scherpen,0.0,Aston Villa,3
 565,M.Sangaré,2.0,Man Utd,3
-566,Silva,3.0,Fulham,3
+566,Silva,4.0,Fulham,3
 567,Horníček,2.0,Brighton,4
 568,Barco,1.0,Nott'm Forest,2
 569,Gonzalo,2.0,Bournemouth,3
@@ -578,18 +578,18 @@ player_id,player_name,predicted_points,opponent_team_name,opp_difficulty_rating
 577,Tomiyasu,0.0,Hull City,2
 578,Mudryk,0.0,Sunderland,3
 579,Araujo,4.0,Everton,3
-580,Charles,2.0,Bournemouth,3
+580,Charles,3.0,Bournemouth,3
 581,Diomande,1.0,Chelsea,4
 582,Madjo,1.0,Ipswich Town,2
 583,Chavarria,2.0,Nott'm Forest,2
 584,Hamer,1.0,Leeds,3
 585,Herrington,1.0,Crystal Palace,2
-586,Mendy,2.0,Crystal Palace,2
+586,Mendy,3.0,Crystal Palace,2
 587,Rulli,0.0,Arsenal,5
 588,Khalaili,2.0,Hull City,2
 589,Gourna-Douath,2.0,Crystal Palace,2
 590,Benda,0.0,Chelsea,4
-591,Enciso,2.0,Aston Villa,3
+591,Enciso,3.0,Aston Villa,3
 592,Ouattara,2.0,Aston Villa,3
 593,Dedić,2.0,Brighton,4
 594,David,0.0,Newcastle,3
@@ -611,12 +611,12 @@ player_id,player_name,predicted_points,opponent_team_name,opp_difficulty_rating
 610,De Fougerolles,0.0,Bournemouth,3
 611,Wan-Bissaka,1.0,Ipswich Town,2
 612,Methalie,0.0,Spurs,3
-613,Ahoka,3.0,Spurs,3
+613,Ahoka,2.0,Spurs,3
 614,Hadjam,1.0,Newcastle,3
 615,Di Gregorio,0.0,Fulham,3
-616,Bouaddi,1.0,Arsenal,5
+616,Bouaddi,2.0,Arsenal,5
 617,Cho,2.0,Crystal Palace,2
-618,Goretzka,2.0,Ipswich Town,2
+618,Goretzka,3.0,Ipswich Town,2
 619,Palacios,2.0,Aston Villa,3
 620,Diouf,1.0,Man Utd,3
 621,McAidoo,1.0,Arsenal,5
@@ -631,14 +631,14 @@ player_id,player_name,predicted_points,opponent_team_name,opp_difficulty_rating
 630,Harwood-Bellis,2.0,Ipswich Town,2
 631,Mbaye,1.0,Ipswich Town,2
 632,Ansah,0.0,Crystal Palace,2
-633,Ahanor,1.0,Hull City,2
+633,Ahanor,0.0,Hull City,2
 634,Fernandez-Pardo,2.0,Brighton,4
 635,Larsson,1.0,Bournemouth,3
 636,Ángel,0.0,Bournemouth,3
-637,Vaz,1.0,Crystal Palace,2
-638,Norton-Cuffy,1.0,Crystal Palace,2
+637,Vaz,0.0,Crystal Palace,2
+638,Norton-Cuffy,2.0,Crystal Palace,2
 639,Andrés,3.0,Newcastle,3
-640,Flemming,2.0,Aston Villa,3
+640,Flemming,1.0,Aston Villa,3
 641,Bard,1.0,Coventry City,2
 642,Thomas,1.0,Crystal Palace,2
 643,Chilwell,0.0,Hull City,2
@@ -673,3 +673,4 @@ player_id,player_name,predicted_points,opponent_team_name,opp_difficulty_rating
 672,Cissé,2.0,Ipswich Town,2
 673,Browne,1.0,Spurs,3
 674,Kaiser,1.0,Bournemouth,3
+675,Proctor,1.0,Spurs,3

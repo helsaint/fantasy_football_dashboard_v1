@@ -1,676 +1,678 @@
 player_id,player_name,predicted_points,opponent_team_name,opp_difficulty_rating
-1,Raya,4.0,Man City,4
-2,Arrizabalaga,1.0,Man City,4
-3,Meslier,0.0,Man City,4
-4,Gabriel,4.0,Man City,4
-5,J.Timber,3.0,Man City,4
-6,Saliba,0.0,Man City,4
-7,Lewis-Skelly,1.0,Man City,4
-8,Calafiori,3.0,Man City,4
-9,Hincapie,1.0,Man City,4
-10,White,1.0,Man City,4
-11,Mosquera,0.0,Man City,4
-12,Saka,1.0,Man City,4
-13,Rice,4.0,Man City,4
-14,Eze,1.0,Man City,4
-15,Ødegaard,4.0,Man City,4
-16,Madueke,4.0,Man City,4
-17,Merino,1.0,Man City,4
-18,Martinelli,0.0,Man City,4
-19,Zubimendi,1.0,Man City,4
-20,Dowman,1.0,Man City,4
-21,Nørgaard,1.0,Liverpool,4
-22,Nwaneri,0.0,Man City,4
-23,Fábio Vieira,0.0,Man City,4
-24,Nelson,0.0,Man City,4
-25,Gyökeres,1.0,Man City,4
-26,Havertz,3.0,Man City,4
-27,G.Jesus,0.0,Man City,4
-28,Martinez,1.0,Nott'm Forest,2
-29,M.Bizot,0.0,Ipswich Town,2
-30,Digne,0.0,Ipswich Town,2
-31,Konsa,4.0,Man City,4
-32,Cash,1.0,Ipswich Town,2
-33,Mings,1.0,Ipswich Town,2
-34,Pau,2.0,Ipswich Town,2
-35,Bogarde,0.0,Ipswich Town,2
-36,Maatsen,2.0,Ipswich Town,2
-37,Lindelöf,2.0,Ipswich Town,2
-38,A.García,0.0,Ipswich Town,2
-39,Nedeljkovic,0.0,Ipswich Town,2
-40,Rogers,4.0,Nott'm Forest,2
-41,Buendía,2.0,Ipswich Town,2
-42,Guessand,1.0,Hull City,2
-43,Tielemans,2.0,Brentford,3
-44,Bailey,0.0,Ipswich Town,2
-45,McGinn,3.0,Ipswich Town,2
-46,Barkley,2.0,Ipswich Town,2
-47,Kamara,2.0,Ipswich Town,2
-48,Onana,0.0,Ipswich Town,2
-49,Iling Jr,0.0,Ipswich Town,2
-50,Burrowes,0.0,Ipswich Town,2
-51,George Hemmings,1.0,Ipswich Town,2
-52,Alysson,3.0,Ipswich Town,2
-53,Manzambi,3.0,Ipswich Town,2
-54,Gomes,1.0,Ipswich Town,2
-55,Watkins,0.0,Ipswich Town,2
-56,Abraham,0.0,Ipswich Town,2
-57,Petrović,4.0,Fulham,3
-58,Forster,0.0,Fulham,3
-59,Dennis,0.0,Fulham,3
-60,Hill,4.0,Fulham,3
-61,Truffert,4.0,Fulham,3
-62,Diakité,1.0,Fulham,3
-63,Milosavljević,0.0,Fulham,3
-64,Smith,3.0,Fulham,3
-65,J.Araujo,0.0,Fulham,3
-66,Soler,0.0,Fulham,3
-67,Rayan,3.0,Fulham,3
-68,Tavernier,4.0,Fulham,3
-69,Scott,2.0,Fulham,3
-70,Kluivert,3.0,Fulham,3
-71,Cook,1.0,Fulham,3
-72,Gannon-Doak,1.0,Fulham,3
-73,Adams,3.0,Fulham,3
-74,Brooks,0.0,Fulham,3
-75,Christie,2.0,Fulham,3
-76,Tóth.A,0.0,Fulham,3
-77,Adli,1.0,Fulham,3
-78,Kroupi.Jr,2.0,Fulham,3
-79,Evanilson,5.0,Fulham,3
-80,Enes Ünal,0.0,Fulham,3
-81,Rodríguez,1.0,Fulham,3
-82,Kelleher,3.0,Man Utd,3
-83,Valdimarsson,0.0,Man Utd,3
-84,Collins,1.0,Man Utd,3
-85,Van den Berg,3.0,Man Utd,3
-86,Lewis-Potter,3.0,Man Utd,3
-87,Ajer,3.0,Man Utd,3
-88,Kayode,4.0,Man Utd,3
-89,Henry,0.0,Man Utd,3
-90,Hickey,1.0,Man Utd,3
-91,Pinnock,2.0,Leeds,3
-92,Ji-soo,0.0,Man Utd,3
-93,Schuster,0.0,Man Utd,3
-94,Schade,3.0,Man Utd,3
-95,O.Dango,2.0,Man Utd,3
-96,Damsgaard,2.0,Man Utd,3
-97,Jensen,2.0,Man Utd,3
-98,Janelt,2.0,Man Utd,3
-99,Milambo,0.0,Man Utd,3
-100,Carvalho,1.0,Man Utd,3
-101,Henderson,2.0,Nott'm Forest,2
-102,Yarmoliuk,2.0,Man Utd,3
-103,Dasilva,0.0,Man Utd,3
-104,Onyeka,2.0,Leeds,3
-105,Anthony,2.0,Man Utd,3
-106,Thiago,2.0,Man Utd,3
-107,Furo,0.0,Man Utd,3
-108,Wilson,2.0,Man Utd,3
-109,Verbruggen,3.0,Newcastle,3
-110,Rushworth,2.0,Leeds,3
-111,Steele,0.0,Newcastle,3
-112,Van Hecke,6.0,Sunderland,3
-113,F.Kadıoğlu,1.0,Newcastle,3
-114,Boscagli,4.0,Newcastle,3
-115,De Cuyper,4.0,Newcastle,3
-116,Dunk,3.0,Newcastle,3
-117,Coppola,0.0,Newcastle,3
-118,Igor,0.0,Newcastle,3
-119,Costinha,3.0,Newcastle,3
-120,Svoboda,0.0,Newcastle,3
-121,Mitoma,0.0,Newcastle,3
-122,Minteh,1.0,Newcastle,3
-123,Hinshelwood,1.0,Newcastle,3
-124,Groß,4.0,Newcastle,3
-125,Georginio,1.0,Newcastle,3
-126,O'Riley,0.0,Newcastle,3
-127,Gomez,4.0,Newcastle,3
-128,Buonanotte,0.0,Newcastle,3
-129,Ayari,4.0,Newcastle,3
-130,Wieffer,2.0,Newcastle,3
-131,Baleba,1.0,Brentford,3
-132,Howell,0.0,Newcastle,3
-133,Watson,0.0,Newcastle,3
-134,Oriola,0.0,Newcastle,3
-135,Yohanna,0.0,Newcastle,3
-136,Welbeck,1.0,Nott'm Forest,2
-137,Tzimas,0.0,Newcastle,3
-138,Kostoulas,3.0,Newcastle,3
-139,Ferguson,0.0,Newcastle,3
-140,Sánchez,0.0,Nott'm Forest,2
-141,Jörgensen,0.0,Nott'm Forest,2
-142,James,0.0,Nott'm Forest,2
-143,Chalobah,0.0,Nott'm Forest,2
-144,Gusto,2.0,Nott'm Forest,2
-145,Fofana,3.0,Nott'm Forest,2
-146,B.Badiashile,0.0,Nott'm Forest,2
-147,Tosin,1.0,Sunderland,3
-148,Hato,1.0,Nott'm Forest,2
-149,Colwill,3.0,Nott'm Forest,2
-150,M.Sarr,0.0,Nott'm Forest,2
-151,Acheampong,2.0,Nott'm Forest,2
-152,Palestra,2.0,Nott'm Forest,2
-153,Disasi,3.0,Hull City,2
-154,Palmer,4.0,Nott'm Forest,2
-155,Enzo,2.0,Arsenal,5
-156,Neto,3.0,Nott'm Forest,2
-157,Estêvão,3.0,Nott'm Forest,2
-158,Gittens,0.0,Nott'm Forest,2
-159,Caicedo,3.0,Nott'm Forest,2
-160,Garnacho,1.0,Ipswich Town,2
-161,Lavia,3.0,Nott'm Forest,2
-162,Andrey Santos,1.0,Brentford,3
-163,D.Essugo,0.0,Nott'm Forest,2
-164,Quenda,1.0,Nott'm Forest,2
-165,João Pedro,1.0,Nott'm Forest,2
-166,N.Jackson,4.0,Ipswich Town,2
-167,Delap,3.0,Chelsea,4
-168,Marc Guiu,0.0,Nott'm Forest,2
-169,Mheuka,0.0,Nott'm Forest,2
-170,Emegha,1.0,Nott'm Forest,2
-171,Dovin,0.0,Leeds,3
-172,Wilson,0.0,Leeds,3
-173,Thomas,1.0,Leeds,3
-174,Kitching,0.0,Leeds,3
-175,van Ewijk,3.0,Leeds,3
-176,Dasilva,2.0,Leeds,3
-177,Kesler-Hayden,0.0,Leeds,3
-178,Bidwell,0.0,Leeds,3
-179,Latibeaudiere,0.0,Leeds,3
-180,Woolfenden,0.0,Leeds,3
-181,Brau,0.0,Leeds,3
-182,Amenda,0.0,Leeds,3
-183,Rudoni,2.0,Leeds,3
-184,Grimes,1.0,Leeds,3
-185,Sakamoto,2.0,Leeds,3
-186,Mason-Clark,1.0,Leeds,3
-187,Eccles,0.0,Leeds,3
-188,Torp,2.0,Leeds,3
-189,Shepherd,0.0,Leeds,3
-190,Tchaouna,1.0,Leeds,3
-191,Borges Rodrigues,0.0,Leeds,3
-192,Andrews,0.0,Leeds,3
-193,Wright,0.0,Leeds,3
-194,Thomas-Asante,1.0,Leeds,3
-195,Simms,0.0,Leeds,3
-196,Markelo,0.0,Leeds,3
-197,Bassette,0.0,Leeds,3
-198,Henderson,3.0,Hull City,2
-199,Benitez,1.0,Hull City,2
-200,Lacroix,1.0,Nott'm Forest,2
-201,Muñoz,2.0,Chelsea,4
-202,Richards,3.0,Hull City,2
-203,Canvot,2.0,Hull City,2
-204,Mitchell,4.0,Hull City,2
-205,Sosa,0.0,Hull City,2
-206,Chadi Riad,0.0,Hull City,2
-207,Mingueza,2.0,Hull City,2
-208,Sarr,0.0,Hull City,2
-209,Johnson,2.0,Liverpool,4
-210,Wharton,2.0,Hull City,2
-211,Yeremy,4.0,Hull City,2
-212,Hughes,1.0,Hull City,2
-213,Lerma,2.0,Hull City,2
-214,Kamada,3.0,Hull City,2
-215,Devenny,0.0,Hull City,2
-216,Esse,0.0,Hull City,2
-217,M.França,0.0,Hull City,2
-218,Doucouré,0.0,Hull City,2
-219,J.Rak-Sakyi,0.0,Hull City,2
-220,Cardines,0.0,Hull City,2
-221,Drakes-Thomas,0.0,Hull City,2
-222,Strand Larsen,2.0,Hull City,2
-223,Mateta,1.0,Hull City,2
-224,Nketiah,1.0,Hull City,2
-225,Uche,0.0,Hull City,2
-226,Pickford,2.0,Liverpool,4
-227,Travers,0.0,Liverpool,4
-228,King,0.0,Liverpool,4
-229,Tarkowski,2.0,Liverpool,4
-230,Branthwaite,2.0,Liverpool,4
-231,Keane,1.0,Liverpool,4
-232,O'Brien,2.0,Liverpool,4
-233,Mykolenko,2.0,Liverpool,4
-234,Patterson,0.0,Liverpool,4
-235,Aznou,0.0,Liverpool,4
-236,Dewsbury-Hall,2.0,Liverpool,4
-237,Ndiaye,4.0,Arsenal,5
-238,Grealish,1.0,Liverpool,4
-239,Garner,2.0,Liverpool,4
-240,Iroegbunam,3.0,Crystal Palace,2
-241,McNeil,2.0,Hull City,2
-242,George,2.0,Liverpool,4
-243,Alcaraz,1.0,Liverpool,4
-244,Armstrong,2.0,Liverpool,4
-245,Dibling,1.0,Liverpool,4
-246,Röhl,2.0,Liverpool,4
-247,Hackney,2.0,Liverpool,4
-248,Beto,0.0,Liverpool,4
-249,Barry,3.0,Liverpool,4
-250,Leno,2.0,Bournemouth,3
-251,Lecomte,0.0,Bournemouth,3
-252,McNally,0.0,Bournemouth,3
-253,Andersen,0.0,Bournemouth,3
-254,Robinson,2.0,Bournemouth,3
-255,J.Cuenca,0.0,Bournemouth,3
-256,Tete,1.0,Bournemouth,3
-257,Bassey,2.0,Bournemouth,3
-258,Castagne,2.0,Bournemouth,3
-259,Diop,2.0,Aston Villa,3
-260,Wilson,2.0,Coventry City,2
-261,Iwobi,3.0,Bournemouth,3
-262,Smith Rowe,0.0,Bournemouth,3
-263,Kevin,0.0,Bournemouth,3
-264,Bobb,3.0,Bournemouth,3
-265,Berge,2.0,Bournemouth,3
-266,Cairney,1.0,Bournemouth,3
-267,Lukić,1.0,Aston Villa,3
-268,King,3.0,Bournemouth,3
-269,Sessegnon,1.0,Bournemouth,3
-270,Reed,0.0,Bournemouth,3
-271,Muniz,2.0,Bournemouth,3
-272,Kusi-Asare,0.0,Bournemouth,3
-273,Phillips,0.0,Crystal Palace,2
-274,Butland,0.0,Crystal Palace,2
-275,Cartwright,0.0,Crystal Palace,2
-276,Lo-Tutala,0.0,Crystal Palace,2
-277,Egan,2.0,Crystal Palace,2
-278,Hughes,0.0,Crystal Palace,2
-279,Ajayi,3.0,Crystal Palace,2
-280,Coyle,3.0,Crystal Palace,2
-281,Drameh,0.0,Crystal Palace,2
-282,Giles,2.0,Crystal Palace,2
-283,Jacob,0.0,Crystal Palace,2
-284,McCarthy,0.0,Crystal Palace,2
-285,McNair,0.0,Crystal Palace,2
-286,Belloumi,4.0,Crystal Palace,2
-287,Millar,0.0,Crystal Palace,2
-288,Dowell,0.0,Crystal Palace,2
-289,Crooks,2.0,Crystal Palace,2
-290,Slater,3.0,Crystal Palace,2
-291,Matazo,0.0,Crystal Palace,2
-292,Ömür,0.0,Crystal Palace,2
-293,Kamara,0.0,Crystal Palace,2
-294,Zambrano,0.0,Crystal Palace,2
-295,McBurnie,5.0,Crystal Palace,2
-296,Akintola,0.0,Crystal Palace,2
-297,Gyabi,0.0,Crystal Palace,2
-298,Destan,0.0,Crystal Palace,2
-299,Burstow,0.0,Crystal Palace,2
-300,Walton,2.0,Aston Villa,3
-301,Palmer,0.0,Aston Villa,3
-302,Button,0.0,Aston Villa,3
-303,Kipré,0.0,Aston Villa,3
-304,O'Shea,2.0,Aston Villa,3
-305,Davis,2.0,Aston Villa,3
-306,Greaves,1.0,Aston Villa,3
-307,Johnson,0.0,Aston Villa,3
-308,Furlong,1.0,Aston Villa,3
-309,Núñez,0.0,Aston Villa,3
-310,Matusiwa,1.0,Aston Villa,3
-311,Burns,0.0,Aston Villa,3
-312,Taylor,0.0,Aston Villa,3
-313,Clarke,1.0,Aston Villa,3
-314,Ogbene,0.0,Aston Villa,3
-315,Fatawu,2.0,Aston Villa,3
-316,Emersonn,1.0,Aston Villa,3
-317,Hirst,0.0,Aston Villa,3
-318,Philogene,1.0,Aston Villa,3
-319,Szmodics,0.0,Aston Villa,3
-320,Akpom,1.0,Aston Villa,3
-321,Walle Egeli,0.0,Aston Villa,3
-322,Al-Hamadi,0.0,Aston Villa,3
-323,McAteer,0.0,Aston Villa,3
-324,Mehmeti,0.0,Aston Villa,3
-325,Darlow,0.0,Brentford,3
-326,Perri,0.0,Coventry City,2
-327,Bijol,0.0,Coventry City,2
-328,Struijk,0.0,Newcastle,3
-329,Rodon,1.0,Coventry City,2
-330,Bogle,4.0,Coventry City,2
-331,Gudmundsson,2.0,Coventry City,2
-332,Justin,5.0,Coventry City,2
-333,Bornauw,0.0,Coventry City,2
-334,Muharemović,5.0,Coventry City,2
-335,Stach,2.0,Coventry City,2
-336,Okafor,2.0,Coventry City,2
-337,Aaronson,1.0,Coventry City,2
-338,Ampadu,4.0,Coventry City,2
-339,Longstaff,2.0,Coventry City,2
-340,Gelhardt,1.0,Crystal Palace,2
-341,Gnonto,0.0,Coventry City,2
-342,Harrison,0.0,Coventry City,2
-343,James,1.0,Coventry City,2
-344,Gruev,1.0,Coventry City,2
-345,Tanaka,3.0,Coventry City,2
-346,Calvert-Lewin,5.0,Coventry City,2
-347,Nmecha,2.0,Coventry City,2
-348,Piroe,0.0,Coventry City,2
-349,Mateo Joseph,0.0,Coventry City,2
-350,A.Becker,5.0,Everton,3
-351,Mamardashvili,0.0,Everton,3
-352,Woodman,0.0,Everton,3
-353,Pecsi,0.0,Everton,3
-354,Jaros,0.0,Everton,3
-355,Davies,0.0,Everton,3
-356,Virgil,5.0,Everton,3
-357,Frimpong,1.0,Everton,3
-358,Kerkez,4.0,Everton,3
-359,Gomez,1.0,Everton,3
-360,Bradley,0.0,Everton,3
-361,Lucky,0.0,Everton,3
-362,Jacquet,5.0,Everton,3
-363,Leoni,0.0,Everton,3
-364,Tsimikas,1.0,Everton,3
-365,Ramsay,0.0,Everton,3
-366,Wirtz,4.0,Everton,3
-367,Gakpo,2.0,Everton,3
-368,Szoboszlai,3.0,Everton,3
-369,Ngumoha,2.0,Everton,3
-370,Chiesa,0.0,Everton,3
-371,Gravenberch,1.0,Everton,3
-372,Mac Allister,5.0,Everton,3
-373,C.Jones,0.0,Everton,3
-374,Endo,0.0,Everton,3
-375,Nyoni,1.0,Everton,3
-376,Bajcetic,0.0,Everton,3
-377,Munoz,2.0,Everton,3
-378,McConnell,0.0,Everton,3
-379,Isak,6.0,Everton,3
-380,Ekitiké,0.0,Everton,3
-381,Koumas,1.0,Everton,3
-382,Danns,0.0,Everton,3
-383,Elliott,0.0,Everton,3
-384,Donnarumma,3.0,Arsenal,5
-385,Trafford,5.0,Coventry City,2
-386,Bettinelli,0.0,Arsenal,5
-387,O'Reilly,2.0,Arsenal,5
-388,Guéhi,2.0,Arsenal,5
-389,Matheus N.,2.0,Arsenal,5
-390,Rúben,3.0,Arsenal,5
-391,Gvardiol,2.0,Arsenal,5
-392,Aït-Nouri,0.0,Arsenal,5
-393,Khusanov,4.0,Arsenal,5
-394,Alleyne,0.0,Arsenal,5
-395,Lewis,1.0,Arsenal,5
-396,Vitor Reis,0.0,Arsenal,5
-397,Semenyo,0.0,Arsenal,5
-398,Foden,1.0,Arsenal,5
-399,Cherki,2.0,Arsenal,5
-400,Doku,4.0,Arsenal,5
-401,Marmoush,3.0,Sunderland,3
-402,Rodrigo,0.0,Arsenal,5
-403,Sávio,1.0,Sunderland,3
-404,Reijnders,0.0,Arsenal,5
-405,N.Gonzalez,1.0,Brighton,4
-406,Kovačić,1.0,Arsenal,5
-407,Echeverri,0.0,Arsenal,5
-408,Phillips,0.0,Arsenal,5
-409,Mukasa,0.0,Arsenal,5
-410,Monga,0.0,Arsenal,5
-411,Haaland,5.0,Arsenal,5
-412,Lammens,3.0,Brentford,3
-413,Bayindir,0.0,Brentford,3
-414,Heaton,0.0,Brentford,3
-415,Dorgu,1.0,Brentford,3
-416,De Ligt,1.0,Brentford,3
-417,Dalot,3.0,Brentford,3
-418,Maguire,2.0,Brentford,3
-419,Martinez,2.0,Brentford,3
-420,Yoro,2.0,Brentford,3
-421,Heaven,1.0,Brentford,3
-422,Mazraoui,1.0,Brentford,3
-423,Shaw,0.0,Brentford,3
-424,Amass,0.0,Brentford,3
-425,Fredricson,0.0,Brentford,3
-426,B.Fernandes,3.0,Brentford,3
-427,Mbeumo,2.0,Brentford,3
-428,Cunha,3.0,Brentford,3
-429,Rashford,0.0,Brentford,3
-430,Mount,1.0,Brentford,3
-431,Amad,2.0,Brentford,3
-432,Mainoo,2.0,Brentford,3
-433,Ugarte,0.0,Brentford,3
-434,J.Fletcher,0.0,Brentford,3
-435,Lacey,1.0,Brentford,3
-436,Collyer,0.0,Brentford,3
-437,Bendito Mantato,0.0,Brentford,3
-438,Fletcher,0.0,Brentford,3
-439,Šeško,0.0,Brentford,3
-440,Zirkzee,1.0,Brentford,3
-441,Obi,0.0,Brentford,3
-442,Pope,0.0,Brighton,4
-443,Gillespie,0.0,Brighton,4
-444,Jaouen,0.0,Brighton,4
-445,Thiaw,2.0,Brighton,4
-446,Schär,1.0,Brighton,4
-447,Botman,1.0,Brighton,4
-448,Burn,2.0,Brighton,4
-449,Hall,2.0,Brighton,4
-450,Livramento,1.0,Brighton,4
-451,A.Murphy,0.0,Brighton,4
-452,Bruno G.,3.0,Man City,4
-453,Barnes,2.0,Brighton,4
-454,Elanga,1.0,Brighton,4
-455,Tonali,3.0,Sunderland,3
-456,J.Ramsey,1.0,Brighton,4
-457,J.Murphy,2.0,Brighton,4
-458,Joelinton,1.0,Brighton,4
-459,L.Miley,1.0,Brighton,4
-460,Willock,2.0,Brighton,4
-461,Touré,1.0,Brighton,4
-462,Steur,2.0,Brighton,4
-463,Woltemade,0.0,Brighton,4
-464,Wissa,1.0,Brighton,4
-465,Osula,2.0,Brighton,4
-466,Neave,0.0,Brighton,4
-467,Sels,2.0,Chelsea,4
-468,John,0.0,Chelsea,4
-469,N.Williams,3.0,Chelsea,4
-470,Morato,0.0,Chelsea,4
-471,Milenković,2.0,Chelsea,4
-472,Murillo,3.0,Chelsea,4
-473,Aina,1.0,Chelsea,4
-474,Jair Cunha,3.0,Chelsea,4
-475,Savona,0.0,Chelsea,4
-476,O.Richards,0.0,Chelsea,4
-477,Abbott,0.0,Chelsea,4
-478,Netz,1.0,Chelsea,4
-479,Bindon,0.0,Chelsea,4
-480,Gibbs-White,3.0,Chelsea,4
-481,Anderson,4.0,Arsenal,5
-482,Hudson-Odoi,1.0,Chelsea,4
-483,Ndoye,2.0,Chelsea,4
-484,Hutchinson,0.0,Chelsea,4
-485,Bakwa,0.0,Chelsea,4
-486,McAtee,3.0,Chelsea,4
-487,Dominguez,1.0,Chelsea,4
-488,I.Sangaré,1.0,Chelsea,4
-489,Yates,2.0,Chelsea,4
-490,Wood,1.0,Chelsea,4
-491,Igor Jesus,1.0,Chelsea,4
-492,Awoniyi,2.0,Leeds,3
-493,Kalimuendo,1.0,Chelsea,4
-494,Vicario,0.0,Sunderland,3
-495,Austin,0.0,Sunderland,3
-496,Kinsky,6.0,Sunderland,3
-497,Dubravka,0.0,Sunderland,3
-498,Senesi,1.0,Sunderland,3
-499,Pedro Porro,4.0,Sunderland,3
-500,Romero,0.0,Sunderland,3
-501,Danso,0.0,Spurs,3
-502,Robertson,4.0,Sunderland,3
-503,Van de Ven,3.0,Sunderland,3
-504,Vuskovic,4.0,Newcastle,3
-505,Spence,0.0,Sunderland,3
-506,Udogie,1.0,Sunderland,3
-507,Phillips,0.0,Sunderland,3
-508,Davies,0.0,Sunderland,3
-509,Byfield,0.0,Sunderland,3
-510,Rowswell,0.0,Sunderland,3
-511,Souza,0.0,Sunderland,3
-512,Kudus,5.0,Sunderland,3
-513,Xavi,0.0,Sunderland,3
-514,Tel,2.0,Sunderland,3
-515,Maddison,1.0,Sunderland,3
-516,Bentancur,1.0,Sunderland,3
-517,Odobert,0.0,Sunderland,3
-518,P.M.Sarr,0.0,Sunderland,3
-519,Gallagher,2.0,Sunderland,3
-520,Bergvall,1.0,Sunderland,3
-521,Kulusevski,1.0,Sunderland,3
-522,Gray,2.0,Sunderland,3
-523,Moore,0.0,Sunderland,3
-524,Olusesi,0.0,Sunderland,3
-525,Fernandes,4.0,Sunderland,3
-526,Solanke,4.0,Sunderland,3
-527,Richarlison,0.0,Sunderland,3
-528,Scarlett,0.0,Sunderland,3
-529,Roefs,4.0,Spurs,3
-530,Patterson,0.0,Spurs,3
-531,Ellborg,0.0,Spurs,3
-532,Ballard,0.0,Spurs,3
-533,Mukiele,3.0,Spurs,3
-534,Hume,3.0,Spurs,3
-535,Alderete,1.0,Spurs,3
-536,Reinildo,3.0,Spurs,3
-537,Seelt,0.0,Spurs,3
-538,Hjelde,0.0,Spurs,3
-539,O'Nien,4.0,Spurs,3
-540,Masuaku,0.0,Spurs,3
-541,Meunier,3.0,Spurs,3
-542,E.Le Fée,4.0,Spurs,3
-543,Diarra,1.0,Spurs,3
-544,Xhaka,1.0,Spurs,3
-545,Sadiki,3.0,Spurs,3
-546,Adingra,0.0,Spurs,3
-547,Mundle,0.0,Spurs,3
-548,Rigg,2.0,Spurs,3
-549,Talbi,2.0,Spurs,3
-550,Jocelin.T,0.0,Spurs,3
-551,N.Angulo,1.0,Spurs,3
-552,Brobbey,2.0,Spurs,3
-553,Isidor,2.0,Spurs,3
-554,Van Oevelen,0.0,Aston Villa,3
-555,Matthews,0.0,Hull City,2
-556,Targett,0.0,Crystal Palace,2
-557,Tzolis,3.0,Man City,4
-558,Schlager,2.0,Chelsea,4
-559,Bamba,0.0,Brighton,4
-560,Penders,2.0,Nott'm Forest,2
-561,Anselmino,0.0,Nott'm Forest,2
-562,Maeda,2.0,Aston Villa,3
-563,Morita,1.0,Crystal Palace,2
-564,Scherpen,0.0,Aston Villa,3
-565,M.Sangaré,2.0,Man Utd,3
-566,Silva,4.0,Fulham,3
-567,Horníček,2.0,Brighton,4
-568,Barco,1.0,Nott'm Forest,2
-569,Gonzalo,2.0,Bournemouth,3
-570,Palacios,2.0,Bournemouth,3
-571,Florentino,2.0,Aston Villa,3
-572,Tzolakis,3.0,Crystal Palace,2
-573,Sanchez,0.0,Fulham,3
-574,Hjertø-Dahl,2.0,Crystal Palace,2
-575,Yirenkyi,2.0,Leeds,3
-576,Stroud,3.0,Crystal Palace,2
-577,Tomiyasu,0.0,Hull City,2
-578,Mudryk,0.0,Sunderland,3
-579,Araujo,4.0,Everton,3
-580,Charles,3.0,Bournemouth,3
-581,Diomande,1.0,Chelsea,4
-582,Madjo,1.0,Ipswich Town,2
-583,Chavarria,2.0,Nott'm Forest,2
-584,Hamer,1.0,Leeds,3
-585,Herrington,1.0,Crystal Palace,2
-586,Mendy,3.0,Crystal Palace,2
-587,Rulli,0.0,Arsenal,5
-588,Khalaili,2.0,Hull City,2
-589,Gourna-Douath,2.0,Crystal Palace,2
-590,Benda,0.0,Chelsea,4
-591,Enciso,3.0,Aston Villa,3
-592,Ouattara,2.0,Aston Villa,3
-593,Dedić,2.0,Brighton,4
-594,David,0.0,Newcastle,3
-595,Gozo,0.0,Hull City,2
-596,Ruggeri,0.0,Ipswich Town,2
-597,Suzuki,3.0,Ipswich Town,2
-598,Elvedi,4.0,Coventry City,2
-599,Cherif,1.0,Leeds,3
-600,Osman,1.0,Newcastle,3
-601,Williams-Barnett,2.0,Sunderland,3
-602,Humphreys,0.0,Aston Villa,3
-603,Lienou,0.0,Coventry City,2
-604,Cresswell,0.0,Coventry City,2
-605,Yalcouyé,1.0,Newcastle,3
-606,Rowe,0.0,Ipswich Town,2
-607,Lynch,0.0,Ipswich Town,2
-608,Jebbison,0.0,Fulham,3
-609,Shahar,0.0,Brighton,4
-610,De Fougerolles,0.0,Bournemouth,3
-611,Wan-Bissaka,1.0,Ipswich Town,2
-612,Methalie,0.0,Spurs,3
-613,Ahoka,2.0,Spurs,3
-614,Hadjam,1.0,Newcastle,3
-615,Di Gregorio,0.0,Fulham,3
-616,Bouaddi,2.0,Arsenal,5
-617,Cho,2.0,Crystal Palace,2
-618,Goretzka,3.0,Ipswich Town,2
-619,Palacios,2.0,Aston Villa,3
-620,Diouf,1.0,Man Utd,3
-621,McAidoo,1.0,Arsenal,5
-622,Braithwaite,0.0,Arsenal,5
-623,Bentley,0.0,Leeds,3
-624,Cozier-Duberry,0.0,Newcastle,3
-625,Cairns,0.0,Coventry City,2
-626,Zepa,0.0,Bournemouth,3
-627,Barcola,4.0,Everton,3
-628,Allan,1.0,Arsenal,5
-629,Zetterer,0.0,Coventry City,2
-630,Harwood-Bellis,2.0,Ipswich Town,2
-631,Mbaye,1.0,Ipswich Town,2
-632,Ansah,0.0,Crystal Palace,2
-633,Ahanor,0.0,Hull City,2
-634,Fernandez-Pardo,2.0,Brighton,4
-635,Larsson,1.0,Bournemouth,3
-636,Ángel,0.0,Bournemouth,3
-637,Vaz,0.0,Crystal Palace,2
-638,Norton-Cuffy,2.0,Crystal Palace,2
-639,Andrés,3.0,Newcastle,3
-640,Flemming,1.0,Aston Villa,3
-641,Bard,1.0,Coventry City,2
-642,Thomas,1.0,Crystal Palace,2
-643,Chilwell,0.0,Hull City,2
-644,Timber,2.0,Hull City,2
-645,Mouzakitis,1.0,Crystal Palace,2
-646,Fofana,1.0,Spurs,3
-647,Osorio,1.0,Hull City,2
-648,Bahoya,1.0,Coventry City,2
-649,Maitland-Niles,1.0,Liverpool,4
-650,Affengruber,2.0,Bournemouth,3
-651,J.Angulo,0.0,Spurs,3
-652,Azeez,0.0,Newcastle,3
-653,Samba,0.0,Arsenal,5
-654,Graham,0.0,Liverpool,4
-655,Gboho,2.0,Leeds,3
-656,Mfuni,2.0,Leeds,3
-657,Nunes,0.0,Man Utd,3
-658,Ibrahim,0.0,Newcastle,3
-659,Miley,0.0,Brighton,4
-660,Fredrick,0.0,Man Utd,3
-661,Balcombe,0.0,Man Utd,3
-662,Nicoll-Jazuli,0.0,Nott'm Forest,2
-663,Pivas,0.0,Brighton,4
-664,Salia,0.0,Brighton,4
-665,Mills,0.0,Brighton,4
-666,Thompson,0.0,Brighton,4
-667,Wright,0.0,Ipswich Town,2
-668,Tutierov,1.0,Spurs,3
-669,Sharman-Lowe,0.0,Nott'm Forest,2
-670,Subuloye,0.0,Nott'm Forest,2
-671,Gunter,1.0,Sunderland,3
-672,Cissé,2.0,Ipswich Town,2
-673,Browne,1.0,Spurs,3
-674,Kaiser,1.0,Bournemouth,3
-675,Proctor,1.0,Spurs,3
+1,Raya,3.0,Spurs,3
+2,Arrizabalaga,1.0,Spurs,3
+3,Meslier,0.0,Spurs,3
+4,Gabriel,3.0,Spurs,3
+5,J.Timber,3.0,Spurs,3
+6,Saliba,2.0,Spurs,3
+7,Lewis-Skelly,1.0,Spurs,3
+8,Calafiori,1.0,Spurs,3
+9,Hincapie,1.0,Spurs,3
+10,White,2.0,Spurs,3
+11,Mosquera,0.0,Spurs,3
+12,Saka,0.0,Spurs,3
+13,Rice,2.0,Spurs,3
+14,Eze,2.0,Spurs,3
+15,Ødegaard,3.0,Spurs,3
+16,Madueke,3.0,Spurs,3
+17,Merino,2.0,Spurs,3
+18,Martinelli,0.0,Spurs,3
+19,Zubimendi,0.0,Spurs,3
+20,Dowman,1.0,Spurs,3
+21,Nørgaard,1.0,Fulham,2
+22,Nwaneri,0.0,Spurs,3
+23,Fábio Vieira,0.0,Spurs,3
+24,Nelson,0.0,Spurs,3
+25,Gyökeres,2.0,Spurs,3
+26,Havertz,2.0,Spurs,3
+27,G.Jesus,0.0,Spurs,3
+28,Martinez,2.0,Liverpool,4
+29,M.Bizot,0.0,Crystal Palace,2
+30,Digne,0.0,Crystal Palace,2
+31,Konsa,2.0,Spurs,3
+32,Cash,2.0,Crystal Palace,2
+33,Mings,0.0,Crystal Palace,2
+34,Pau,3.0,Crystal Palace,2
+35,Bogarde,0.0,Crystal Palace,2
+36,Maatsen,4.0,Crystal Palace,2
+37,Lindelöf,3.0,Crystal Palace,2
+38,A.García,0.0,Crystal Palace,2
+39,Nedeljkovic,0.0,Crystal Palace,2
+40,Rogers,3.0,Liverpool,4
+41,Buendía,2.0,Crystal Palace,2
+42,Guessand,2.0,Aston Villa,3
+43,Tielemans,3.0,Coventry City,2
+44,Bailey,0.0,Crystal Palace,2
+45,McGinn,4.0,Crystal Palace,2
+46,Barkley,1.0,Crystal Palace,2
+47,Kamara,3.0,Crystal Palace,2
+48,Onana,0.0,Crystal Palace,2
+49,Iling Jr,0.0,Crystal Palace,2
+50,Burrowes,0.0,Crystal Palace,2
+51,George Hemmings,1.0,Crystal Palace,2
+52,Alysson,3.0,Crystal Palace,2
+53,Manzambi,4.0,Crystal Palace,2
+54,Gomes,3.0,Crystal Palace,2
+55,Watkins,0.0,Crystal Palace,2
+56,Abraham,0.0,Crystal Palace,2
+57,Petrović,4.0,Hull City,2
+58,Forster,0.0,Hull City,2
+59,Dennis,0.0,Hull City,2
+60,Hill,4.0,Hull City,2
+61,Truffert,4.0,Hull City,2
+62,Diakité,1.0,Hull City,2
+63,Milosavljević,0.0,Hull City,2
+64,Smith,3.0,Hull City,2
+65,J.Araujo,0.0,Hull City,2
+66,Soler,0.0,Hull City,2
+67,Rayan,3.0,Hull City,2
+68,Tavernier,4.0,Hull City,2
+69,Scott,2.0,Hull City,2
+70,Kluivert,2.0,Hull City,2
+71,Cook,1.0,Hull City,2
+72,Gannon-Doak,1.0,Hull City,2
+73,Adams,3.0,Hull City,2
+74,Brooks,1.0,Hull City,2
+75,Christie,2.0,Hull City,2
+76,Tóth.A,0.0,Hull City,2
+77,Adli,1.0,Hull City,2
+78,Kroupi.Jr,2.0,Hull City,2
+79,Evanilson,4.0,Hull City,2
+80,Enes Ünal,0.0,Hull City,2
+81,Rodríguez,1.0,Hull City,2
+82,Kelleher,2.0,Man City,4
+83,Valdimarsson,0.0,Man City,4
+84,Collins,0.0,Man City,4
+85,Van den Berg,2.0,Man City,4
+86,Lewis-Potter,3.0,Man City,4
+87,Ajer,3.0,Man City,4
+88,Kayode,2.0,Man City,4
+89,Henry,0.0,Man City,4
+90,Hickey,0.0,Man City,4
+91,Pinnock,3.0,Man Utd,3
+92,Ji-soo,0.0,Man City,4
+93,Schuster,0.0,Man City,4
+94,Schade,2.0,Man City,4
+95,O.Dango,3.0,Man City,4
+96,Damsgaard,2.0,Man City,4
+97,Jensen,1.0,Man City,4
+98,Janelt,2.0,Man City,4
+99,Milambo,0.0,Man City,4
+100,Carvalho,2.0,Man City,4
+101,Henderson,2.0,Liverpool,4
+102,Yarmoliuk,1.0,Man City,4
+103,Dasilva,0.0,Man City,4
+104,Onyeka,2.0,Man Utd,3
+105,Anthony,2.0,Man City,4
+106,Thiago,0.0,Man City,4
+107,Furo,0.0,Man City,4
+108,Wilson,2.0,Man City,4
+109,Verbruggen,5.0,Nott'm Forest,2
+110,Rushworth,3.0,Man Utd,3
+111,Steele,0.0,Nott'm Forest,2
+112,Van Hecke,2.0,Arsenal,4
+113,F.Kadıoğlu,3.0,Nott'm Forest,2
+114,Boscagli,2.0,Nott'm Forest,2
+115,De Cuyper,4.0,Nott'm Forest,2
+116,Dunk,1.0,Nott'm Forest,2
+117,Coppola,0.0,Nott'm Forest,2
+118,Igor,0.0,Nott'm Forest,2
+119,Costinha,3.0,Nott'm Forest,2
+120,Svoboda,1.0,Nott'm Forest,2
+121,Mitoma,0.0,Nott'm Forest,2
+122,Minteh,2.0,Nott'm Forest,2
+123,Hinshelwood,2.0,Nott'm Forest,2
+124,Groß,4.0,Nott'm Forest,2
+125,Georginio,3.0,Nott'm Forest,2
+126,O'Riley,0.0,Nott'm Forest,2
+127,Gomez,4.0,Nott'm Forest,2
+128,Buonanotte,0.0,Nott'm Forest,2
+129,Ayari,3.0,Nott'm Forest,2
+130,Wieffer,1.0,Nott'm Forest,2
+131,Baleba,0.0,Coventry City,2
+132,Howell,0.0,Nott'm Forest,2
+133,Watson,0.0,Nott'm Forest,2
+134,Oriola,0.0,Nott'm Forest,2
+135,Yohanna,0.0,Nott'm Forest,2
+136,Welbeck,1.0,Liverpool,4
+137,Tzimas,0.0,Nott'm Forest,2
+138,Kostoulas,2.0,Nott'm Forest,2
+139,Ferguson,0.0,Nott'm Forest,2
+140,Sánchez,0.0,Liverpool,4
+141,Jörgensen,0.0,Liverpool,4
+142,James,0.0,Liverpool,4
+143,Chalobah,0.0,Liverpool,4
+144,Gusto,2.0,Liverpool,4
+145,Fofana,1.0,Liverpool,4
+146,B.Badiashile,0.0,Liverpool,4
+147,Tosin,0.0,Arsenal,4
+148,Hato,0.0,Liverpool,4
+149,Colwill,2.0,Liverpool,4
+150,M.Sarr,0.0,Liverpool,4
+151,Acheampong,2.0,Liverpool,4
+152,Palestra,1.0,Liverpool,4
+153,Disasi,2.0,Aston Villa,3
+154,Palmer,3.0,Liverpool,4
+155,Enzo,2.0,Brentford,4
+156,Neto,2.0,Liverpool,4
+157,Estêvão,2.0,Liverpool,4
+158,Gittens,0.0,Liverpool,4
+159,Caicedo,2.0,Liverpool,4
+160,Garnacho,1.0,Crystal Palace,2
+161,Lavia,2.0,Liverpool,4
+162,Andrey Santos,1.0,Coventry City,2
+163,D.Essugo,0.0,Liverpool,4
+164,Quenda,1.0,Liverpool,4
+165,João Pedro,0.0,Liverpool,4
+166,N.Jackson,5.0,Crystal Palace,2
+167,Delap,2.0,Brighton,4
+168,Marc Guiu,0.0,Liverpool,4
+169,Mheuka,0.0,Liverpool,4
+170,Emegha,2.0,Liverpool,4
+171,Dovin,0.0,Man Utd,3
+172,Wilson,0.0,Man Utd,3
+173,Thomas,3.0,Man Utd,3
+174,Kitching,0.0,Man Utd,3
+175,van Ewijk,2.0,Man Utd,3
+176,Dasilva,1.0,Man Utd,3
+177,Kesler-Hayden,0.0,Man Utd,3
+178,Bidwell,0.0,Man Utd,3
+179,Latibeaudiere,0.0,Man Utd,3
+180,Woolfenden,0.0,Man Utd,3
+181,Brau,0.0,Man Utd,3
+182,Amenda,0.0,Man Utd,3
+183,Rudoni,3.0,Man Utd,3
+184,Grimes,2.0,Man Utd,3
+185,Sakamoto,4.0,Man Utd,3
+186,Mason-Clark,1.0,Man Utd,3
+187,Eccles,0.0,Man Utd,3
+188,Torp,2.0,Man Utd,3
+189,Shepherd,0.0,Man Utd,3
+190,Tchaouna,0.0,Man Utd,3
+191,Borges Rodrigues,0.0,Man Utd,3
+192,Andrews,0.0,Man Utd,3
+193,Wright,0.0,Man Utd,3
+194,Thomas-Asante,3.0,Man Utd,3
+195,Simms,1.0,Man Utd,3
+196,Markelo,0.0,Man Utd,3
+197,Bassette,0.0,Man Utd,3
+198,Henderson,2.0,Aston Villa,3
+199,Benitez,0.0,Aston Villa,3
+200,Lacroix,0.0,Liverpool,4
+201,Muñoz,2.0,Brighton,4
+202,Richards,2.0,Aston Villa,3
+203,Canvot,1.0,Aston Villa,3
+204,Mitchell,1.0,Aston Villa,3
+205,Sosa,0.0,Aston Villa,3
+206,Chadi Riad,0.0,Aston Villa,3
+207,Mingueza,1.0,Aston Villa,3
+208,Sarr,0.0,Aston Villa,3
+209,Johnson,2.0,Fulham,2
+210,Wharton,2.0,Aston Villa,3
+211,Yeremy,2.0,Aston Villa,3
+212,Hughes,1.0,Aston Villa,3
+213,Lerma,2.0,Aston Villa,3
+214,Kamada,2.0,Aston Villa,3
+215,Devenny,0.0,Aston Villa,3
+216,Esse,0.0,Aston Villa,3
+217,M.França,0.0,Aston Villa,3
+218,Doucouré,0.0,Aston Villa,3
+219,J.Rak-Sakyi,0.0,Aston Villa,3
+220,Cardines,0.0,Aston Villa,3
+221,Drakes-Thomas,0.0,Aston Villa,3
+222,Strand Larsen,2.0,Aston Villa,3
+223,Mateta,1.0,Aston Villa,3
+224,Nketiah,1.0,Aston Villa,3
+225,Uche,0.0,Aston Villa,3
+226,Pickford,2.0,Fulham,2
+227,Travers,0.0,Fulham,2
+228,King,0.0,Fulham,2
+229,Tarkowski,1.0,Fulham,2
+230,Branthwaite,3.0,Fulham,2
+231,Keane,1.0,Fulham,2
+232,O'Brien,3.0,Fulham,2
+233,Mykolenko,1.0,Fulham,2
+234,Patterson,0.0,Fulham,2
+235,Aznou,0.0,Fulham,2
+236,Dewsbury-Hall,4.0,Fulham,2
+237,Ndiaye,2.0,Brentford,4
+238,Grealish,2.0,Fulham,2
+239,Garner,3.0,Fulham,2
+240,Iroegbunam,1.0,Bournemouth,4
+241,McNeil,2.0,Aston Villa,3
+242,George,1.0,Fulham,2
+243,Alcaraz,1.0,Fulham,2
+244,Armstrong,2.0,Fulham,2
+245,Dibling,2.0,Fulham,2
+246,Röhl,2.0,Fulham,2
+247,Hackney,2.0,Fulham,2
+248,Beto,0.0,Fulham,2
+249,Barry,4.0,Fulham,2
+250,Leno,3.0,Everton,3
+251,Lecomte,0.0,Everton,3
+252,McNally,0.0,Everton,3
+253,Andersen,0.0,Everton,3
+254,Robinson,2.0,Everton,3
+255,J.Cuenca,0.0,Everton,3
+256,Tete,3.0,Everton,3
+257,Bassey,3.0,Everton,3
+258,Castagne,2.0,Everton,3
+259,Diop,3.0,Leeds,3
+260,Wilson,2.0,Ipswich Town,2
+261,Iwobi,3.0,Everton,3
+262,Smith Rowe,0.0,Everton,3
+263,Kevin,0.0,Everton,3
+264,Bobb,2.0,Everton,3
+265,Berge,3.0,Everton,3
+266,Cairney,1.0,Everton,3
+267,Lukić,3.0,Leeds,3
+268,King,3.0,Everton,3
+269,Sessegnon,2.0,Everton,3
+270,Reed,0.0,Everton,3
+271,Muniz,3.0,Everton,3
+272,Kusi-Asare,0.0,Everton,3
+273,Phillips,0.0,Bournemouth,4
+274,Butland,0.0,Bournemouth,4
+275,Cartwright,0.0,Bournemouth,4
+276,Lo-Tutala,0.0,Bournemouth,4
+277,Egan,1.0,Bournemouth,4
+278,Hughes,0.0,Bournemouth,4
+279,Ajayi,2.0,Bournemouth,4
+280,Coyle,2.0,Bournemouth,4
+281,Drameh,0.0,Bournemouth,4
+282,Giles,1.0,Bournemouth,4
+283,Jacob,0.0,Bournemouth,4
+284,McCarthy,0.0,Bournemouth,4
+285,McNair,0.0,Bournemouth,4
+286,Belloumi,3.0,Bournemouth,4
+287,Millar,0.0,Bournemouth,4
+288,Dowell,0.0,Bournemouth,4
+289,Crooks,2.0,Bournemouth,4
+290,Slater,2.0,Bournemouth,4
+291,Matazo,0.0,Bournemouth,4
+292,Ömür,0.0,Bournemouth,4
+293,Kamara,0.0,Bournemouth,4
+294,Zambrano,0.0,Bournemouth,4
+295,McBurnie,4.0,Bournemouth,4
+296,Akintola,0.0,Bournemouth,4
+297,Gyabi,0.0,Bournemouth,4
+298,Destan,0.0,Bournemouth,4
+299,Burstow,0.0,Bournemouth,4
+300,Walton,4.0,Leeds,3
+301,Palmer,0.0,Leeds,3
+302,Button,0.0,Leeds,3
+303,Kipré,0.0,Leeds,3
+304,O'Shea,4.0,Leeds,3
+305,Davis,4.0,Leeds,3
+306,Greaves,1.0,Leeds,3
+307,Johnson,0.0,Leeds,3
+308,Furlong,1.0,Leeds,3
+309,Núñez,0.0,Leeds,3
+310,Matusiwa,1.0,Leeds,3
+311,Burns,0.0,Leeds,3
+312,Taylor,0.0,Leeds,3
+313,Clarke,1.0,Leeds,3
+314,Ogbene,0.0,Leeds,3
+315,Fatawu,3.0,Leeds,3
+316,Emersonn,2.0,Leeds,3
+317,Hirst,0.0,Leeds,3
+318,Philogene,1.0,Leeds,3
+319,Szmodics,0.0,Leeds,3
+320,Akpom,1.0,Leeds,3
+321,Walle Egeli,0.0,Leeds,3
+322,Al-Hamadi,0.0,Leeds,3
+323,McAteer,0.0,Leeds,3
+324,Mehmeti,0.0,Leeds,3
+325,Darlow,0.0,Coventry City,2
+326,Perri,0.0,Ipswich Town,2
+327,Bijol,0.0,Ipswich Town,2
+328,Struijk,2.0,Nott'm Forest,2
+329,Rodon,2.0,Ipswich Town,2
+330,Bogle,3.0,Ipswich Town,2
+331,Gudmundsson,3.0,Ipswich Town,2
+332,Justin,4.0,Ipswich Town,2
+333,Bornauw,0.0,Ipswich Town,2
+334,Muharemović,4.0,Ipswich Town,2
+335,Stach,2.0,Ipswich Town,2
+336,Okafor,3.0,Ipswich Town,2
+337,Aaronson,2.0,Ipswich Town,2
+338,Ampadu,4.0,Ipswich Town,2
+339,Longstaff,3.0,Ipswich Town,2
+340,Gelhardt,1.0,Bournemouth,4
+341,Gnonto,0.0,Ipswich Town,2
+342,Harrison,0.0,Ipswich Town,2
+343,James,2.0,Ipswich Town,2
+344,Gruev,0.0,Ipswich Town,2
+345,Tanaka,3.0,Ipswich Town,2
+346,Calvert-Lewin,5.0,Ipswich Town,2
+347,Nmecha,1.0,Ipswich Town,2
+348,Piroe,0.0,Ipswich Town,2
+349,Mateo Joseph,0.0,Ipswich Town,2
+350,A.Becker,4.0,Chelsea,4
+351,Mamardashvili,0.0,Chelsea,4
+352,Woodman,0.0,Chelsea,4
+353,Pecsi,0.0,Chelsea,4
+354,Jaros,0.0,Chelsea,4
+355,Davies,0.0,Chelsea,4
+356,Virgil,3.0,Chelsea,4
+357,Frimpong,1.0,Chelsea,4
+358,Kerkez,2.0,Chelsea,4
+359,Gomez,1.0,Chelsea,4
+360,Bradley,0.0,Chelsea,4
+361,Lucky,0.0,Chelsea,4
+362,Jacquet,4.0,Chelsea,4
+363,Leoni,0.0,Chelsea,4
+364,Tsimikas,1.0,Chelsea,4
+365,Ramsay,0.0,Chelsea,4
+366,Wirtz,4.0,Chelsea,4
+367,Gakpo,1.0,Chelsea,4
+368,Szoboszlai,4.0,Chelsea,4
+369,Ngumoha,2.0,Chelsea,4
+370,Chiesa,0.0,Chelsea,4
+371,Gravenberch,0.0,Chelsea,4
+372,Mac Allister,2.0,Chelsea,4
+373,C.Jones,0.0,Chelsea,4
+374,Endo,0.0,Chelsea,4
+375,Nyoni,1.0,Chelsea,4
+376,Bajcetic,0.0,Chelsea,4
+377,Munoz,2.0,Chelsea,4
+378,McConnell,0.0,Chelsea,4
+379,Isak,4.0,Chelsea,4
+380,Ekitiké,0.0,Chelsea,4
+381,Koumas,1.0,Chelsea,4
+382,Danns,0.0,Chelsea,4
+383,Elliott,0.0,Chelsea,4
+384,Donnarumma,2.0,Brentford,4
+385,Trafford,3.0,Ipswich Town,2
+386,Bettinelli,0.0,Brentford,4
+387,O'Reilly,2.0,Brentford,4
+388,Guéhi,2.0,Brentford,4
+389,Matheus N.,2.0,Brentford,4
+390,Rúben,1.0,Brentford,4
+391,Gvardiol,2.0,Brentford,4
+392,Aït-Nouri,0.0,Brentford,4
+393,Khusanov,2.0,Brentford,4
+394,Alleyne,0.0,Brentford,4
+395,Lewis,0.0,Brentford,4
+396,Vitor Reis,0.0,Brentford,4
+397,Semenyo,1.0,Brentford,4
+398,Foden,1.0,Brentford,4
+399,Cherki,1.0,Brentford,4
+400,Doku,3.0,Brentford,4
+401,Marmoush,2.0,Arsenal,4
+402,Rodrigo,0.0,Brentford,4
+403,Sávio,1.0,Arsenal,4
+404,Reijnders,0.0,Brentford,4
+405,N.Gonzalez,1.0,Sunderland,2
+406,Kovačić,1.0,Brentford,4
+407,Echeverri,0.0,Brentford,4
+408,Phillips,0.0,Brentford,4
+409,Mukasa,0.0,Brentford,4
+410,Monga,0.0,Brentford,4
+411,Haaland,5.0,Brentford,4
+412,Lammens,3.0,Coventry City,2
+413,Bayindir,0.0,Coventry City,2
+414,Heaton,0.0,Coventry City,2
+415,Dorgu,3.0,Coventry City,2
+416,De Ligt,3.0,Coventry City,2
+417,Dalot,3.0,Coventry City,2
+418,Maguire,2.0,Coventry City,2
+419,Martinez,3.0,Coventry City,2
+420,Yoro,2.0,Coventry City,2
+421,Heaven,1.0,Coventry City,2
+422,Mazraoui,1.0,Coventry City,2
+423,Shaw,2.0,Coventry City,2
+424,Amass,0.0,Coventry City,2
+425,Fredricson,0.0,Coventry City,2
+426,B.Fernandes,5.0,Coventry City,2
+427,Mbeumo,3.0,Coventry City,2
+428,Cunha,2.0,Coventry City,2
+429,Rashford,0.0,Coventry City,2
+430,Mount,1.0,Coventry City,2
+431,Amad,2.0,Coventry City,2
+432,Mainoo,4.0,Coventry City,2
+433,Ugarte,0.0,Coventry City,2
+434,J.Fletcher,0.0,Coventry City,2
+435,Lacey,1.0,Coventry City,2
+436,Collyer,0.0,Coventry City,2
+437,Bendito Mantato,0.0,Coventry City,2
+438,Fletcher,0.0,Coventry City,2
+439,Šeško,0.0,Coventry City,2
+440,Zirkzee,4.0,Coventry City,2
+441,Obi,0.0,Coventry City,2
+442,Pope,0.0,Sunderland,2
+443,Gillespie,0.0,Sunderland,2
+444,Jaouen,0.0,Sunderland,2
+445,Thiaw,3.0,Sunderland,2
+446,Schär,1.0,Sunderland,2
+447,Botman,1.0,Sunderland,2
+448,Burn,2.0,Sunderland,2
+449,Hall,4.0,Sunderland,2
+450,Livramento,2.0,Sunderland,2
+451,A.Murphy,0.0,Sunderland,2
+452,Bruno G.,2.0,Spurs,3
+453,Barnes,6.0,Sunderland,2
+454,Elanga,2.0,Sunderland,2
+455,Tonali,2.0,Arsenal,4
+456,J.Ramsey,2.0,Sunderland,2
+457,J.Murphy,1.0,Sunderland,2
+458,Joelinton,1.0,Sunderland,2
+459,L.Miley,2.0,Sunderland,2
+460,Willock,2.0,Sunderland,2
+461,Touré,1.0,Sunderland,2
+462,Steur,1.0,Sunderland,2
+463,Woltemade,0.0,Sunderland,2
+464,Wissa,2.0,Sunderland,2
+465,Osula,2.0,Sunderland,2
+466,Neave,0.0,Sunderland,2
+467,Sels,2.0,Brighton,4
+468,John,0.0,Brighton,4
+469,N.Williams,2.0,Brighton,4
+470,Morato,0.0,Brighton,4
+471,Milenković,2.0,Brighton,4
+472,Murillo,2.0,Brighton,4
+473,Aina,1.0,Brighton,4
+474,Jair Cunha,2.0,Brighton,4
+475,Savona,0.0,Brighton,4
+476,O.Richards,0.0,Brighton,4
+477,Abbott,0.0,Brighton,4
+478,Netz,1.0,Brighton,4
+479,Bindon,0.0,Brighton,4
+480,Gibbs-White,3.0,Brighton,4
+481,Anderson,3.0,Brentford,4
+482,Hudson-Odoi,0.0,Brighton,4
+483,Ndoye,1.0,Brighton,4
+484,Hutchinson,0.0,Brighton,4
+485,Bakwa,0.0,Brighton,4
+486,McAtee,2.0,Brighton,4
+487,Dominguez,0.0,Brighton,4
+488,I.Sangaré,1.0,Brighton,4
+489,Yates,2.0,Brighton,4
+490,Wood,1.0,Brighton,4
+491,Igor Jesus,2.0,Brighton,4
+492,Awoniyi,2.0,Man Utd,3
+493,Kalimuendo,1.0,Brighton,4
+494,Vicario,0.0,Arsenal,4
+495,Austin,0.0,Arsenal,4
+496,Kinsky,2.0,Arsenal,4
+497,Dubravka,0.0,Arsenal,4
+498,Senesi,2.0,Arsenal,4
+499,Pedro Porro,2.0,Arsenal,4
+500,Romero,0.0,Arsenal,4
+501,Danso,1.0,Newcastle,3
+502,Robertson,2.0,Arsenal,4
+503,Van de Ven,2.0,Arsenal,4
+504,Vuskovic,3.0,Nott'm Forest,2
+505,Spence,0.0,Arsenal,4
+506,Udogie,2.0,Arsenal,4
+507,Phillips,0.0,Arsenal,4
+508,Davies,0.0,Arsenal,4
+509,Byfield,0.0,Arsenal,4
+510,Rowswell,0.0,Arsenal,4
+511,Souza,0.0,Arsenal,4
+512,Kudus,2.0,Arsenal,4
+513,Xavi,0.0,Arsenal,4
+514,Tel,1.0,Arsenal,4
+515,Maddison,2.0,Arsenal,4
+516,Bentancur,1.0,Arsenal,4
+517,Odobert,0.0,Arsenal,4
+518,P.M.Sarr,0.0,Arsenal,4
+519,Gallagher,2.0,Arsenal,4
+520,Bergvall,1.0,Arsenal,4
+521,Kulusevski,1.0,Arsenal,4
+522,Gray,2.0,Arsenal,4
+523,Moore,0.0,Arsenal,4
+524,Olusesi,0.0,Arsenal,4
+525,Fernandes,2.0,Arsenal,4
+526,Solanke,2.0,Arsenal,4
+527,Richarlison,0.0,Arsenal,4
+528,Scarlett,0.0,Arsenal,4
+529,Roefs,3.0,Newcastle,3
+530,Patterson,0.0,Newcastle,3
+531,Ellborg,0.0,Newcastle,3
+532,Ballard,0.0,Newcastle,3
+533,Mukiele,3.0,Newcastle,3
+534,Hume,3.0,Newcastle,3
+535,Alderete,0.0,Newcastle,3
+536,Reinildo,3.0,Newcastle,3
+537,Seelt,0.0,Newcastle,3
+538,Hjelde,0.0,Newcastle,3
+539,O'Nien,3.0,Newcastle,3
+540,Masuaku,0.0,Newcastle,3
+541,Meunier,2.0,Newcastle,3
+542,E.Le Fée,2.0,Newcastle,3
+543,Diarra,0.0,Newcastle,3
+544,Xhaka,1.0,Newcastle,3
+545,Sadiki,3.0,Newcastle,3
+546,Adingra,0.0,Newcastle,3
+547,Mundle,0.0,Newcastle,3
+548,Rigg,2.0,Newcastle,3
+549,Talbi,3.0,Newcastle,3
+550,Jocelin.T,1.0,Newcastle,3
+551,N.Angulo,1.0,Newcastle,3
+552,Brobbey,1.0,Newcastle,3
+553,Isidor,3.0,Newcastle,3
+554,Van Oevelen,0.0,Leeds,3
+555,Matthews,0.0,Aston Villa,3
+556,Targett,0.0,Bournemouth,4
+557,Tzolis,2.0,Spurs,3
+558,Schlager,2.0,Brighton,4
+559,Bamba,1.0,Sunderland,2
+560,Penders,0.0,Liverpool,4
+561,Anselmino,0.0,Liverpool,4
+562,Maeda,1.0,Leeds,3
+563,Morita,0.0,Bournemouth,4
+564,Scherpen,0.0,Leeds,3
+565,M.Sangaré,2.0,Man City,4
+566,Silva,4.0,Hull City,2
+567,Horníček,4.0,Sunderland,2
+568,Barco,1.0,Liverpool,4
+569,Gonzalo,1.0,Everton,3
+570,Palacios,1.0,Everton,3
+571,Florentino,1.0,Leeds,3
+572,Tzolakis,2.0,Bournemouth,4
+573,Sanchez,0.0,Hull City,2
+574,Hjertø-Dahl,1.0,Bournemouth,4
+575,Yirenkyi,1.0,Man Utd,3
+576,Stroud,2.0,Bournemouth,4
+577,Tomiyasu,0.0,Aston Villa,3
+578,Mudryk,0.0,Arsenal,4
+579,Araujo,3.0,Chelsea,4
+580,Charles,3.0,Everton,3
+581,Diomande,1.0,Brighton,4
+582,Madjo,2.0,Crystal Palace,2
+583,Chavarria,1.0,Liverpool,4
+584,Hamer,2.0,Man Utd,3
+585,Herrington,1.0,Bournemouth,4
+586,Mendy,2.0,Bournemouth,4
+587,Rulli,0.0,Brentford,4
+588,Khalaili,2.0,Aston Villa,3
+589,Gourna-Douath,2.0,Bournemouth,4
+590,Benda,0.0,Brighton,4
+591,Enciso,4.0,Leeds,3
+592,Ouattara,3.0,Leeds,3
+593,Dedić,2.0,Sunderland,2
+594,David,0.0,Nott'm Forest,2
+595,Gozo,1.0,Aston Villa,3
+596,Ruggeri,0.0,Crystal Palace,2
+597,Suzuki,4.0,Crystal Palace,2
+598,Elvedi,3.0,Ipswich Town,2
+599,Cherif,2.0,Man Utd,3
+600,Osman,1.0,Nott'm Forest,2
+601,Williams-Barnett,2.0,Arsenal,4
+602,Humphreys,0.0,Leeds,3
+603,Lienou,0.0,Ipswich Town,2
+604,Cresswell,0.0,Ipswich Town,2
+605,Yalcouyé,0.0,Nott'm Forest,2
+606,Rowe,0.0,Crystal Palace,2
+607,Lynch,0.0,Crystal Palace,2
+608,Jebbison,0.0,Hull City,2
+609,Shahar,0.0,Sunderland,2
+610,De Fougerolles,0.0,Everton,3
+611,Wan-Bissaka,2.0,Crystal Palace,2
+612,Methalie,1.0,Newcastle,3
+613,Ahoka,3.0,Newcastle,3
+614,Hadjam,1.0,Nott'm Forest,2
+615,Di Gregorio,0.0,Hull City,2
+616,Bouaddi,2.0,Brentford,4
+617,Cho,2.0,Bournemouth,4
+618,Goretzka,2.0,Crystal Palace,2
+619,Palacios,3.0,Leeds,3
+620,Diouf,1.0,Man City,4
+621,McAidoo,0.0,Brentford,4
+622,Braithwaite,0.0,Brentford,4
+623,Bentley,0.0,Man Utd,3
+624,Cozier-Duberry,0.0,Nott'm Forest,2
+625,Cairns,0.0,Ipswich Town,2
+626,Zepa,0.0,Everton,3
+627,Barcola,3.0,Chelsea,4
+628,Allan,1.0,Brentford,4
+629,Zetterer,0.0,Ipswich Town,2
+630,Harwood-Bellis,3.0,Crystal Palace,2
+631,Mbaye,2.0,Crystal Palace,2
+632,Ansah,1.0,Bournemouth,4
+633,Ahanor,0.0,Aston Villa,3
+634,Fernandez-Pardo,1.0,Sunderland,2
+635,Larsson,2.0,Everton,3
+636,Ángel,0.0,Everton,3
+637,Vaz,0.0,Bournemouth,4
+638,Norton-Cuffy,1.0,Bournemouth,4
+639,Andrés,4.0,Nott'm Forest,2
+640,Flemming,2.0,Leeds,3
+641,Bard,2.0,Ipswich Town,2
+642,Thomas,2.0,Bournemouth,4
+643,Chilwell,1.0,Aston Villa,3
+644,Timber,2.0,Aston Villa,3
+645,Mouzakitis,1.0,Bournemouth,4
+646,Fofana,1.0,Newcastle,3
+647,Osorio,1.0,Aston Villa,3
+648,Bahoya,1.0,Ipswich Town,2
+649,Maitland-Niles,1.0,Fulham,2
+650,Affengruber,3.0,Everton,3
+651,J.Angulo,0.0,Newcastle,3
+652,Azeez,1.0,Nott'm Forest,2
+653,Samba,0.0,Brentford,4
+654,Graham,0.0,Fulham,2
+655,Gboho,3.0,Man Utd,3
+656,Mfuni,4.0,Man Utd,3
+657,Nunes,0.0,Man City,4
+658,Ibrahim,0.0,Nott'm Forest,2
+659,Miley,0.0,Sunderland,2
+660,Fredrick,0.0,Man City,4
+661,Balcombe,0.0,Man City,4
+662,Nicoll-Jazuli,0.0,Liverpool,4
+663,Pivas,0.0,Sunderland,2
+664,Salia,0.0,Sunderland,2
+665,Mills,0.0,Sunderland,2
+666,Thompson,0.0,Sunderland,2
+667,Wright,0.0,Crystal Palace,2
+668,Tutierov,0.0,Newcastle,3
+669,Sharman-Lowe,0.0,Liverpool,4
+670,Subuloye,0.0,Liverpool,4
+671,Gunter,0.0,Arsenal,4
+672,Cissé,0.0,Crystal Palace,2
+673,Browne,0.0,Newcastle,3
+674,Kaiser,0.0,Everton,3
+675,Proctor,1.0,Newcastle,3
+676,G. Pickford,1.0,Fulham,2
+677,Jones,1.0,Newcastle,3
